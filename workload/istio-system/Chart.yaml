@@ -4,10 +4,10 @@ version: 0.0.0
 dependencies:
   - name: base
     version: 1.30.3
-    repository: https://istio-release.storage.googleapis.com/charts
+    repository: https://blob.istio.io/istio-release/charts
   - name: istiod
     version: 1.30.2
-    repository: https://istio-release.storage.googleapis.com/charts
+    repository: https://blob.istio.io/istio-release/charts
   - name: gateway
     version: 1.30.2
-    repository: https://istio-release.storage.googleapis.com/charts
+    repository: https://blob.istio.io/istio-release/charts

@@ -4,11 +4,17 @@ base:
   base:
     validationFailurePolicy: Fail
 istiod:
+  global:
+    hub: docker.io/istio
   base:
     validationFailurePolicy: Fail
 gateway:
   name: istio-ingressgateway
   kind: DaemonSet
+  imagePullPolicy: IfNotPresent
+  # Wait for istiod to serve the new proxy image before recreating gateway pods.
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
   autoscaling:
     enabled: false
   service:
